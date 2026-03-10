@@ -1,4 +1,4 @@
-- name: Disable a user for 2 minutes
+- name: Disable a user for 7 days
   hosts: all
   become: true
 
@@ -21,5 +21,5 @@
         state: started
         enabled: true
 
-    - name: Schedule unlock in 2 minutes
-      shell: echo "usermod -U {{ target_user }}" | at now + 2 minutes
+    - name: Schedule unlock in 7 days
+      shell: echo "usermod -U {{ target_user }}" | at now + 7 dyas

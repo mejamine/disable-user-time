@@ -1,6 +1,6 @@
 # Temporary User Disable Playbook
 
-This repository includes a playbook that **temporarily disables a Linux user account for 2 minutes**.
+This repository includes a playbook that **temporarily disables a Linux user account for 7 days**.
 
 The playbook locks the user account immediately and schedules an automatic unlock using the **`at` scheduler**.  
 This allows administrators to temporarily block access without manually re-enabling the account later.
@@ -14,7 +14,7 @@ The playbook works across common Linux distributions by ensuring the required sc
 - Lock the target user account  
 - Install the `at` scheduling package  
 - Ensure the `atd` service is enabled and running  
-- Schedule a job to unlock the user after 2 minutes  
+- Schedule a job to unlock the user after 7 days  
 
 ---
 
@@ -49,4 +49,4 @@ This playbook supports common Linux distributions that use the standard `usermod
 
 ```yaml
 target_user: testuser
-disable_duration: 2 minutes
+disable_duration: 7 days
